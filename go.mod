@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/golang/mock v1.6.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.1
 	github.com/sclevine/spec v1.4.0
 	github.com/sidelight-labs/libc v1.2.2
 	go.opentelemetry.io/otel/trace v1.48.0
